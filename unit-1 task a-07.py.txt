@@ -1,0 +1,8 @@
+p = float(input("enter principle amount:"))
+r = float(input("enter rate of interest:"))
+t = int(input("enter time in years:"))
+
+amount = p * (1 + r / 100) ** t
+
+print("compound interest:", ci)
+print("total amount", amount)
